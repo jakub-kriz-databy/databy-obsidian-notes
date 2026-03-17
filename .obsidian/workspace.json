@@ -167,12 +167,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "medplus-eo9-integrace.md",
+                "file": "databy-marketing-some.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "medplus-eo9-integrace"
+              "title": "databy-marketing-some"
             }
           },
           {
@@ -277,7 +277,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "medplus-eo9-integrace.md",
+                "file": "databy-marketing-some.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -287,7 +287,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for medplus-eo9-integrace"
+              "title": "Backlinks for databy-marketing-some"
             }
           },
           {
@@ -362,19 +362,20 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "github-sync:Sync with Remote": false
     }
   },
   "active": "7c772d481abae4a7",
   "lastOpenFiles": [
-    "upgates-docs.md",
+    "ai-enablement-open-table.md",
     "medplus-eo9-integrace.md",
+    "upgates-docs.md",
     "tectura-gcp-sandboxes.md",
     "tectura-hight-level-infra.md",
     "mrakyhracek.md",
     "oekoplan-sow-naceneni-a-phasing.md",
     "databy-poznamky-4.brezna2026.md",
-    "ai-enablement-open-table.md",
     "tectura-new-sandbox-user-mail.md",
     "proficio-keeper.md",
     "Welcome.md",
